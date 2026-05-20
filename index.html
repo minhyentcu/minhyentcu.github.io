@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phạm Minh Yến — Senior .NET 8 & Angular Engineer</title>
+  <meta name="description" content="Senior full-stack engineer with 7 years building production .NET 8 and Angular systems. Available for freelance and contract work." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['"Space Grotesk"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
+          },
+          colors: {
+            ink: { 950: '#0a0a0b', 900: '#111113', 800: '#1a1a1d', 700: '#26262b', 500: '#6b6b75', 300: '#b8b8c0', 100: '#ededf0' },
+            accent: { DEFAULT: '#ff6b35', soft: '#ff8c61', dim: '#cc5429' },
+          },
+          animation: {
+            'fade-up': 'fade-up 0.6s ease-out both',
+            'pulse-slow': 'pulse 4s cubic-bezier(0.4,0,0.6,1) infinite',
+          },
+          keyframes: {
+            'fade-up': { '0%': { opacity: 0, transform: 'translateY(20px)' }, '100%': { opacity: 1, transform: 'translateY(0)' } },
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body { font-feature-settings: "cv02","cv03","cv04","cv11"; }
+    .grid-bg {
+      background-image:
+        linear-gradient(rgba(255,107,53,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,107,53,0.04) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+    .glow { box-shadow: 0 0 80px -20px rgba(255,107,53,0.4); }
+    .text-balance { text-wrap: balance; }
+    ::selection { background: #ff6b35; color: #0a0a0b; }
+  </style>
+</head>
+<body class="bg-ink-950 text-ink-100 font-sans antialiased">
+
+  <!-- NAV -->
+  <nav class="fixed top-0 inset-x-0 z-50 backdrop-blur-md bg-ink-950/70 border-b border-ink-800">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#" class="font-display font-bold text-lg tracking-tight">
+        <span class="text-accent">/</span>phamminhyen
+      </a>
+      <div class="hidden md:flex items-center gap-8 text-sm text-ink-300">
+        <a href="#work" class="hover:text-ink-100 transition">Work</a>
+        <a href="#stack" class="hover:text-ink-100 transition">Stack</a>
+        <a href="#about" class="hover:text-ink-100 transition">About</a>
+        <a href="#contact" class="px-4 py-2 rounded-full bg-accent text-ink-950 font-semibold hover:bg-accent-soft transition">Hire me</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="relative grid-bg pt-40 pb-32 px-6 overflow-hidden">
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-accent/10 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="relative max-w-6xl mx-auto">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-ink-700 bg-ink-900/50 text-xs text-ink-300 mb-8 animate-fade-up">
+        <span class="w-2 h-2 rounded-full bg-green-400 animate-pulse-slow"></span>
+        Available for new projects
+      </div>
+      <h1 class="font-display text-5xl md:text-7xl lg:text-8xl font-bold leading-[0.95] tracking-tight text-balance animate-fade-up" style="animation-delay:0.1s">
+        Senior <span class="text-accent">.NET 8</span> &amp; <span class="text-accent">Angular</span> engineer building production-grade web systems.
+      </h1>
+      <p class="mt-8 text-xl md:text-2xl text-ink-300 max-w-3xl leading-relaxed text-balance animate-fade-up" style="animation-delay:0.2s">
+        7 years shipping clean architectures, scalable APIs and modern SPAs for clients across fintech, SaaS and enterprise.
+      </p>
+      <div class="mt-12 flex flex-wrap gap-4 animate-fade-up" style="animation-delay:0.3s">
+        <a href="#contact" class="px-7 py-4 rounded-full bg-accent text-ink-950 font-semibold hover:bg-accent-soft transition glow">
+          Start a project →
+        </a>
+        <a href="#work" class="px-7 py-4 rounded-full border border-ink-700 hover:border-ink-500 hover:bg-ink-900 transition">
+          View case studies
+        </a>
+      </div>
+
+      <!-- Stats -->
+      <div class="mt-24 grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl animate-fade-up" style="animation-delay:0.4s">
+        <div>
+          <div class="font-display text-4xl font-bold text-accent">7+</div>
+          <div class="text-sm text-ink-300 mt-1">Years of .NET</div>
+        </div>
+        <div>
+          <div class="font-display text-4xl font-bold text-accent">40+</div>
+          <div class="text-sm text-ink-300 mt-1">Projects shipped</div>
+        </div>
+        <div>
+          <div class="font-display text-4xl font-bold text-accent">15+</div>
+          <div class="text-sm text-ink-300 mt-1">Happy clients</div>
+        </div>
+        <div>
+          <div class="font-display text-4xl font-bold text-accent">99%</div>
+          <div class="text-sm text-ink-300 mt-1">On-time delivery</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK / CASE STUDIES -->
+  <section id="work" class="px-6 py-24 border-t border-ink-800">
+    <div class="max-w-6xl mx-auto">
+      <div class="flex items-end justify-between mb-12">
+        <div>
+          <div class="text-accent text-sm font-mono mb-2">// 01 — SELECTED WORK</div>
+          <h2 class="font-display text-4xl md:text-5xl font-bold">Recent case studies</h2>
+        </div>
+        <a href="#contact" class="hidden md:inline text-sm text-ink-300 hover:text-accent transition">Request full portfolio →</a>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- Project 1: AdtifyGlobal -->
+        <article class="group p-8 rounded-2xl bg-ink-900 border border-ink-800 hover:border-accent/50 transition-all">
+          <div class="flex items-center justify-between mb-6">
+            <span class="text-xs font-mono text-ink-500">ADTECH · 2024–2026</span>
+            <span class="text-xs px-2 py-1 rounded-full bg-accent/10 text-accent">.NET 8 · Aspire · AI</span>
+          </div>
+          <h3 class="font-display text-2xl font-bold mb-3 group-hover:text-accent transition">AdtifyGlobal — AI-Powered Ads Operations Platform</h3>
+          <p class="text-ink-300 leading-relaxed mb-6">A multi-domain platform orchestrating <span class="text-ink-100">30+ services</span> across AI Creative generation, ads campaign management, compliance auditing and KOL insights. Built on .NET 8 + Aspire with distributed workers for Facebook profile crawling, TikTok KOL extraction, audio analysis for Reel generation, and <span class="text-ink-100">5 production Chrome Extensions</span> for ad checking, link scraping and compliance.</p>
+          <div class="flex flex-wrap gap-2 text-xs">
+            <span class="px-2 py-1 rounded bg-ink-800 text-ink-300">.NET Aspire</span>
+            <span class="px-2 py-1 rounded bg-ink-800 text-ink-300">SignalR</span>
+            <span class="px-2 py-1 rounded bg-ink-800 text-ink-300">Chrome Ext</span>
+            <span class="px-2 py-1 rounded bg-ink-800 text-ink-300">TTS / Audio</span>
+            <span class="px-2 py-1 rounded bg-ink-800 text-ink-300">MSSQL</span>
+          </div>
+        </article>
+
+        <!-- Project 2: AdsManager -->
+        <article class="group p-8 rounded-2xl bg-ink-900 border border-ink-800 hover:border-accent/50 transition-all">
+          <div class="flex items-center justify-between mb-6">
+            <span class="text-xs font-mono text-ink-500">MARKETING · 2024–2026</span>
+            <span class="text-xs px-2 py-1 rounded-full bg-accent/10 text-accent">.NET 8 · OAuth2 / OIDC</span>
+          </div>
+          <h3 class="font-display text-2xl font-bold mb-3 group-hover:text-accent transition">AdsManager — Facebook Ads &amp; CRM Integration</h3>
+          <p class="text-ink-300 leading-relaxed mb-6">Full-stack platform for Facebook Ads operations integrated with Pancake CRM. Designed using Clean Architecture across <span class="text-ink-100">7 host applications</span> (API, AuthServer, AdminApp, Dashboard, AppUI, ApiIntegration, BackgroundService) with <span class="text-ink-100">35+ business services</span>, <span class="text-ink-100">10 RBAC permission modules</span>, and <span class="text-ink-100">18+ scheduled cron jobs</span> for ad sync, audience updates, and automated reporting to Google Sheets.</p>
+          <div class="flex flex-wrap gap-2 text-xs">
+            <span class="px-2 py-1 rounded bg-ink-800 text-ink-300">EF Core 8</span>
+            <span class="px-2 py-1 rounded bg-ink-800 text-ink-300">OpenIddict</span>
+            <span class="px-2 py-1 rounded bg-ink-800 text-ink-300">FB Marketing API</span>
+            <span class="px-2 py-1 rounded bg-ink-800 text-ink-300">Pancake API</span>
+            <span class="px-2 py-1 rounded bg-ink-800 text-ink-300">AutoMapper</span>
+          </div>
+        </article>
+
+        <!-- Project 3: SimCardRentalV2 -->
+        <article class="group p-8 rounded-2xl bg-ink-900 border border-ink-800 hover:border-accent/50 transition-all">
+          <div class="flex items-center justify-between mb-6">
+            <span class="text-xs font-mono text-ink-500">TELECOM · 2023</span>
+            <span class="text-xs px-2 py-1 rounded-full bg-accent/10 text-accent">ASP.NET Core · Multi-portal</span>
+          </div>
+          <h3 class="font-display text-2xl font-bold mb-3 group-hover:text-accent transition">SimCardRental V2 — B2B2C Rental Platform</h3>
+          <p class="text-ink-300 leading-relaxed mb-6">End-to-end SIM card rental operations across <span class="text-ink-100">3 distinct portals</span> — public web for customers, dealer portal for distribution partners, and an admin back-office. Backed by a unified REST API, dedicated upload services for KYC documents, and shared services / data layer to keep business logic consistent. Designed for multi-role authentication and reliable file handling at scale.</p>
+          <div class="flex flex-wrap gap-2 text-xs">
+            <span class="px-2 py-1 rounded bg-ink-800 text-ink-300">ASP.NET Core</span>
+            <span class="px-2 py-1 rounded bg-ink-800 text-ink-300">EF Core</span>
+            <span class="px-2 py-1 rounded bg-ink-800 text-ink-300">MSSQL</span>
+            <span class="px-2 py-1 rounded bg-ink-800 text-ink-300">REST API</span>
+            <span class="px-2 py-1 rounded bg-ink-800 text-ink-300">File Upload</span>
+          </div>
+        </article>
+
+        <!-- Project 4: KflyBooking -->
+        <article class="group p-8 rounded-2xl bg-ink-900 border border-ink-800 hover:border-accent/50 transition-all">
+          <div class="flex items-center justify-between mb-6">
+            <span class="text-xs font-mono text-ink-500">TRAVEL · 2024</span>
+            <span class="text-xs px-2 py-1 rounded-full bg-accent/10 text-accent">ASP.NET Core · Booking</span>
+          </div>
+          <h3 class="font-display text-2xl font-bold mb-3 group-hover:text-accent transition">KflyBooking — Flight Ticket Booking System</h3>
+          <p class="text-ink-300 leading-relaxed mb-6">A clean <span class="text-ink-100">5-tier ASP.NET Core</span> booking system handling flight search, fare quoting, seat reservation, customer profiles and order lifecycle. Layered architecture (API · ApiIntegration · Services · Data · Shared / ViewModels) provides a maintainable foundation that any new developer can onboard onto in days, not weeks.</p>
+          <div class="flex flex-wrap gap-2 text-xs">
+            <span class="px-2 py-1 rounded bg-ink-800 text-ink-300">ASP.NET Core</span>
+            <span class="px-2 py-1 rounded bg-ink-800 text-ink-300">EF Core</span>
+            <span class="px-2 py-1 rounded bg-ink-800 text-ink-300">REST API</span>
+            <span class="px-2 py-1 rounded bg-ink-800 text-ink-300">Clean Architecture</span>
+            <span class="px-2 py-1 rounded bg-ink-800 text-ink-300">MVC</span>
+          </div>
+        </article>
+
+        <!-- Project 5: bds-test1 (Featured, full-width) -->
+        <article class="group md:col-span-2 p-8 rounded-2xl bg-gradient-to-br from-ink-900 to-ink-900/40 border border-accent/30 hover:border-accent/60 transition-all relative overflow-hidden">
+          <div class="absolute -top-20 -right-20 w-64 h-64 bg-accent/10 rounded-full blur-3xl pointer-events-none"></div>
+          <div class="relative">
+            <div class="flex items-center justify-between mb-6">
+              <span class="text-xs font-mono text-accent">★ FEATURED · REAL ESTATE · 2022–2023</span>
+              <span class="text-xs px-2 py-1 rounded-full bg-accent/20 text-accent">Nuxt 3 · Vue 3 · TypeScript</span>
+            </div>
+            <h3 class="font-display text-3xl font-bold mb-4 group-hover:text-accent transition">BDS Platform — Real Estate Marketplace &amp; VIP Subscription</h3>
+            <p class="text-ink-300 leading-relaxed mb-6 text-lg">A full-featured real estate marketplace built on <span class="text-ink-100">Nuxt 3 + Vue 3 + Pinia + TypeScript</span>, spanning <span class="text-ink-100">30+ pages</span> covering property posting, search, member tiers, VIP subscription quotes, partner registration, news, recruitment and travel guides. Engineered for buyer engagement with <span class="text-ink-100">Pannellum 360° panoramic tours</span>, <span class="text-ink-100">Google Maps + marker clustering</span> for spatial property discovery, <span class="text-ink-100">SignalR + Firebase</span> for real-time chat and notifications, and i18n for multi-market expansion.</p>
+            <div class="grid md:grid-cols-3 gap-4 mb-6">
+              <div class="text-sm">
+                <div class="text-accent font-mono text-xs mb-1">// REAL ESTATE</div>
+                <div class="text-ink-300">Property posting · VIP quote tiers · Map discovery · 360° tours</div>
+              </div>
+              <div class="text-sm">
+                <div class="text-accent font-mono text-xs mb-1">// COMMUNITY</div>
+                <div class="text-ink-300">Member portal · Partner registration · Social feed · News &amp; tourism</div>
+              </div>
+              <div class="text-sm">
+                <div class="text-accent font-mono text-xs mb-1">// REAL-TIME</div>
+                <div class="text-ink-300">Live chat · Notifications · Firebase auth · Payment recharge</div>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2 text-xs">
+              <span class="px-2 py-1 rounded bg-ink-800 text-ink-300">Nuxt 3 SSR</span>
+              <span class="px-2 py-1 rounded bg-ink-800 text-ink-300">Pinia</span>
+              <span class="px-2 py-1 rounded bg-ink-800 text-ink-300">TypeScript</span>
+              <span class="px-2 py-1 rounded bg-ink-800 text-ink-300">Google Maps API</span>
+              <span class="px-2 py-1 rounded bg-ink-800 text-ink-300">SignalR</span>
+              <span class="px-2 py-1 rounded bg-ink-800 text-ink-300">Firebase</span>
+              <span class="px-2 py-1 rounded bg-ink-800 text-ink-300">Pannellum 360°</span>
+              <span class="px-2 py-1 rounded bg-ink-800 text-ink-300">VeeValidate</span>
+              <span class="px-2 py-1 rounded bg-ink-800 text-ink-300">GSAP</span>
+              <span class="px-2 py-1 rounded bg-ink-800 text-ink-300">i18n</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STACK -->
+  <section id="stack" class="px-6 py-24 border-t border-ink-800 bg-ink-900/30">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-accent text-sm font-mono mb-2">// 02 — TECHNICAL STACK</div>
+      <h2 class="font-display text-4xl md:text-5xl font-bold mb-16">Tools I reach for daily</h2>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div>
+          <h3 class="font-display text-xl font-bold mb-4 text-accent">Backend</h3>
+          <ul class="space-y-3 text-ink-300">
+            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-accent"></span> .NET 8 · ASP.NET Core · Web API</li>
+            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-accent"></span> Entity Framework Core · Dapper</li>
+            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-accent"></span> SignalR · gRPC · MassTransit</li>
+            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-accent"></span> Clean / Hexagonal Architecture</li>
+            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-accent"></span> xUnit · Moq · Testcontainers</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-display text-xl font-bold mb-4 text-accent">Frontend</h3>
+          <ul class="space-y-3 text-ink-300">
+            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-accent"></span> Angular 14-17 · AngularJS legacy</li>
+            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-accent"></span> Vue 3 · Nuxt 3 · Pinia</li>
+            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-accent"></span> TypeScript · RxJS · SCSS · Tailwind</li>
+            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-accent"></span> Bootstrap · Material · PrimeNG</li>
+            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-accent"></span> Google Maps · SignalR · Firebase</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-display text-xl font-bold mb-4 text-accent">Data &amp; DevOps</h3>
+          <ul class="space-y-3 text-ink-300">
+            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-accent"></span> SQL Server · PostgreSQL · MongoDB</li>
+            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-accent"></span> Redis · RabbitMQ · Kafka</li>
+            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-accent"></span> Docker · Kubernetes · Helm</li>
+            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-accent"></span> Azure · AWS · GitHub Actions</li>
+            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-accent"></span> Observability — OpenTelemetry, Seq</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="px-6 py-24 border-t border-ink-800">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-accent text-sm font-mono mb-2">// 03 — ABOUT</div>
+      <h2 class="font-display text-4xl md:text-5xl font-bold mb-12">A senior engineer who ships.</h2>
+      <div class="space-y-6 text-lg text-ink-300 leading-relaxed">
+        <p>I've spent the last 7 years writing production .NET — from monolithic ASP.NET MVC apps to modern .NET 8 microservices. On the frontend I've ridden the full Angular journey: 1.x → 17, RxJS to Signals.</p>
+        <p>My focus: <span class="text-ink-100">clean architecture, measurable performance, and code your team can still read in 2 years.</span> I'm equally comfortable owning a feature end-to-end or joining an existing team and respecting their conventions.</p>
+        <p>I work async-first across timezones, communicate in clear English, and treat deadlines as commitments — not aspirations.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="px-6 py-32 border-t border-ink-800 relative overflow-hidden">
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-accent/10 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="relative max-w-4xl mx-auto text-center">
+      <div class="text-accent text-sm font-mono mb-4">// 04 — LET'S WORK TOGETHER</div>
+      <h2 class="font-display text-5xl md:text-6xl font-bold mb-6 text-balance">Got a project that needs senior hands?</h2>
+      <p class="text-xl text-ink-300 mb-12 max-w-2xl mx-auto">Drop me a line. I usually reply within 24 hours and offer a free 30-minute scoping call before any commitment.</p>
+
+      <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+        <a href="mailto:phamminhyen97@gmail.com" class="px-8 py-4 rounded-full bg-accent text-ink-950 font-semibold hover:bg-accent-soft transition glow text-lg">
+          phamminhyen97@gmail.com
+        </a>
+        <a href="https://github.com/minhyentcu" target="_blank" rel="noopener" class="px-8 py-4 rounded-full border border-ink-700 hover:border-ink-500 hover:bg-ink-900 transition inline-flex items-center gap-2">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.7.1-.7 1.2 0 1.9 1.2 1.9 1.2 1.1 1.9 2.9 1.4 3.6 1 .1-.8.4-1.4.8-1.7-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.4-.5-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.6.2 2.8.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+          GitHub
+        </a>
+      </div>
+
+      <div class="mt-16 inline-flex items-center gap-2 px-4 py-2 rounded-full border border-ink-700 bg-ink-900/50 text-sm text-ink-300">
+        <span class="w-2 h-2 rounded-full bg-green-400 animate-pulse-slow"></span>
+        Currently accepting projects · Based in Asia/Bangkok (GMT+7)
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="px-6 py-12 border-t border-ink-800">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-ink-500">
+      <div>© 2026 Phạm Minh Yến. Built with care, deployed with confidence.</div>
+      <div class="font-mono">v1.0 · last shipped May 2026</div>
+    </div>
+  </footer>
+
+  <script>
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const t = document.querySelector(a.getAttribute('href'));
+        if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+      });
+    });
+  </script>
+</body>
+</html>
